@@ -1,0 +1,130 @@
+<div class="container">
+    <div  class="box">
+        <div class="video-container">
+            
+
+            <div class="body" >
+                <h2 class="icon">Solutions</h2>
+                <div class="right">
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="sustain.gif" alt="sustain.gif" />
+                            <p>Sustainable event management</p>
+                        </div>
+                         
+                        <div class="text">
+                            
+                            <p>Sustainable event management</p>
+                            <p>
+                                From concept to execution, we manage all aspects of event planning with a focus on sustainability.
+                            </p>
+                        </div>
+                        
+                    </div>
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="decor.gif" alt="decor.gif" />
+                            <p>Eco-friendly venues</p>
+                        </div>
+                        <div class="text">
+                            <p>Eco-friendly venues</p>
+                            <p>
+                                Partnering with eco-friendly venues which follow green practices, including energy efficiency and waste management.
+                            </p>
+                        </div>
+                        
+                    </div>
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="venue.gif" alt="venue.gif" />
+                            <p>Organic plant-based menu</p>
+                        </div>
+                        
+                        <div class="text">
+                            <p>Organic plant-based menu</p>
+                            <p>
+                                Offering organic, locally sourced, and plant-based menu options to reduce the carbon footprint.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="decor.gif" alt="decor.gif" />
+                            <p>Recycled decorations</p>
+                        </div>
+                        <div class="text">
+                            <p>Recycled decorations</p>
+                            <p>
+                                Using reusable, biodegradable, and recycled materials for decorations and event supplies.
+                            </p>
+                        </div>
+                    </div>
+                
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="transport.gif" alt="transport.gif" />
+                            <p>Eco-friendly transport</p>
+                        </div>
+                        <div class="text">
+                            <p>Eco-friendly transport</p>
+                            <p>Promoting carpooling, shuttle services, and the use of electric or hybrid vehicles.</p>
+                        </div>
+                    </div>
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="waste.gif" alt="waste.gif" />
+                            <p>Zero-waste strategy</p>
+                        </div>
+                        <div class="text">
+                            <p>Zero-waste strategy</p>
+                            <p>Implementing zero-waste strategies, including recycling, composting, and reducing single-use plastics.</p>
+                        </div>
+                    </div>
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="certify.gif" alt="certify.gif" />
+                            <p>Sustainability certification</p>
+                        </div>
+                        <div class="text">
+                            <p>Sustainability certification</p>
+                            <p>Providing certification for events that meet high sustainability standards.</p>
+                        </div>
+                    </div>
+                    <div class="cardsContent">
+                        <div class="title">
+                            <img src="automate.gif" alt="automate.gif" />
+                            <p>Event monitoring platform</p>
+                        </div>
+                        <div class="text">
+                            <p>Event monitoring platform</p>
+                            <p>Build a bespoke platform i.e dashboard to monitor and evaluate seamless event delivery, real time data to maximise efficiency.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="phone ">
+                    <img src="sustain.gif" alt="sustain.gif" class="icon phone_img" (click)="toggle(1)" />
+                    <img src="decor.gif" alt="decor.gif" class="icon" (click)="toggle(2)" />
+                    <img src="venue.gif" alt="venue.gif" class="icon" (click)="toggle(3)" />
+                    <img src="decor.gif" alt="decor.gif" class="icon" (click)="toggle(4)" />
+                    <img src="transport.gif" alt="transport.gif" class="icon" (click)="toggle(5)" />
+                    <img src="waste.gif" alt="waste.gif" class="icon" (click)="toggle(6)" />
+                    <img src="certify.gif" alt="certify.gif" class="icon" (click)="toggle(7)" />
+                    <img src="automate.gif" alt="automate.gif" class="icon" (click)="toggle(8)" />
+
+                </div>
+            </div>
+            
+        </div>
+        <div [class.show]="modal!=0" [class.hide]="modal==0" class="modal" >
+            <div>
+                <p>{{getCardContent(modal).title}}</p>
+                <p>{{getCardContent(modal).desc}}</p>
+                <p (click)="toggle(0)">close</p>
+            </div>
+        </div>
+
+    </div>
+  </div>
+
+  
+  

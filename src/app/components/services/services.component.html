@@ -1,0 +1,118 @@
+
+<div class="body" id="AboutUs" #AboutUs>
+    <div class="section1">
+        <p class="welcomtext CapitalTextContent" id="text">
+            At <span style="color: #1E3001;">Greenovation Events</span>, we turn your dreams into unforgettable experiences
+        </p>
+        
+        
+    </div>
+    <div class="section2 boxx">
+        <div class="img1 " >
+            <div class="cont">
+                <div class="hovertext display overchange">
+                    <p>
+                        Our founder Estelle Kateregga has built a company where every celebration is an opportunity to make a meaningful impact. Inspired by a lifelong passion for nature, we infuse sustainability into every event—reducing waste, conserving resources, and partnering with eco-conscious suppliers. We believe that events matter: they create lasting memories, bring people together, and help protect our planet. Join us in crafting experiences that are not only magical but also responsible and truly impactful. 🌱
+                    </p>
+                </div>
+            </div>
+            <img (click)="toggle(1)" src="info.png" alt="info" class="info" />
+        </div>
+    </div>
+    <div class="section3" >
+        <p class="p1 CapitalTextContent">Sustainable Events, Powered by Meaningful Partnerships.</p>
+    
+    
+        <div class="p2">
+            <p class="textContent">with Real Impact – Less Waste, Fewer Emissions, More Change.</p>
+            <p class="textContent">Luxury, Elevated. Sustainability, Redefined. Your Event, Reimagined.</p>
+        </div>
+    </div>
+    <div class="img2 section4 boxx">
+        <div>
+            <div class="img2_1" >
+                
+                <img (click)="toggle(2)" src="info.png" alt="info" class="info" />
+            </div>
+            <p class="p3 textContent">Where Unforgettable Moments Meet Sustainable Innovation."
+                Partnerships
+            </p>
+        </div>
+        <div class="img2_2" >
+            <img (click)="toggle(3)" src="info.png" alt="info" class="info" />
+        </div>
+        
+    </div>
+
+    
+    <div class="section5 boxx">
+        <div class="e1 " >
+            <div class="cont">
+                <div class="hovertext display">
+                    <p>
+                        Food presentation is an art that combines aesthetics, functionality, and storytelling to create a memorable dining experience. When done well, it enhances the appeal of the food, reflects the event’s theme.
+                    </p>
+                </div>
+            </div>
+            <img (click)="toggle(4)" src="info.png" alt="info" class="info" />
+        </div>
+    </div>
+
+    <p style="margin-bottom: 50px;" id="Services"></p>
+    <div class="section6 boxx">
+        <div class="section6 content">
+            <p class="services_title textContent" >OUR SERVICES</p>
+
+            <div class="services textContent">
+                <div *ngFor="let service of services; let i = index">
+                    <p class="s1" [class.hideslide]="currentSlide!= i" [class.showslide]="currentSlide == i" >{{service}}</p>
+                </div>
+            </div>
+        </div>
+        <div [class.hideslide]="!isVisible" [class.showslide]="isVisible" class="slide_sevices1" style="background-image: url('1.jpg');">
+
+        </div>
+        <div [class.hideslide]="isVisible" [class.showslide]="!isVisible" class="slide_sevices1" style="background-image: url('5.jpg');">
+
+        </div>
+
+    </div>
+
+    
+    <div class="end section7 boxx">
+        <div class="para1">
+            <p class="textContent">WE ARE BUILDING</p>
+            <p class="textContent">A NEW MINDSET</p>
+            <p class="textContent">AROUND EVENTS</p>
+        </div>
+        <div>
+            <a class="para2 textContent" href="https://wa.me/27782324084" >
+                <p >LET'S TALK</p>
+                <img  src="arrow-left.png" alt="arrow"/>
+            </a>
+        </div>
+    </div>
+
+</div>
+
+<div class="modal" [class.hide]="num == 100" [class.show]="num !=100">
+    <div class="close" (click)="toggle(100)">
+        <p>Close</p>
+    </div>
+    <div class="modalcontent">
+        <p *ngIf="num == 1">
+            Our founder Estelle Kateregga has built a company where every celebration is an opportunity to make a meaningful impact. Inspired by a lifelong passion for nature, we infuse sustainability into every event—reducing waste, conserving resources, and partnering with eco-conscious suppliers. We believe that events matter: they create lasting memories, bring people together, and help protect our planet. Join us in crafting experiences that are not only magical but also responsible and truly impactful. 🌱
+        </p>
+        <p *ngIf="num == 2">
+            We are sourcing fresh, seasonal ingredients directly from local farms.
+            <br>
+            Let’s create an event that leaves a lasting impression not a footprint. Contact us today to plan your sustainable celebration!
+        </p>
+        <p *ngIf="num == 3">
+            We provide a complete, sustainable event experience—from responsibly sourced catering and cutting-edge audio-visuals to immersive entertainment and streamlined logistics. By choosing eco-friendly suppliers and prioritizing waste reduction, we minimize our carbon footprint without compromising quality or style. With robust security, health and wellness options, and dynamic marketing support, every detail is covered. Trust us to create an unforgettable event that respects both your vision and the planet.
+        </p>
+        <p *ngIf="num == 4">
+            Food presentation is an art that combines aesthetics, functionality, and storytelling to create a memorable dining experience. When done well, it enhances the appeal of the food, reflects the event’s theme.
+        </p>
+    </div>
+</div>

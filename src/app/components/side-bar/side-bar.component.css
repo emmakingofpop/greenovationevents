@@ -1,0 +1,98 @@
+.body{
+    background-color: #0F3E35;
+    font-family: 'Montserrat', sans-serif;
+    box-shadow: 20px 20px 20px 20px rgba(0, 0, 0, 0.297) ;
+    width: 95vw;
+    height: 100vh;
+    position: fixed;
+    z-index: 4000;
+    right: 0;
+}
+.body>ul{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 20px;
+    align-items: center;
+    list-style: none;
+    padding-top: 100px;
+}
+
+.body>ul>li{
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: normal;
+  cursor: pointer;
+}
+
+
+.search>div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.21);
+  border-radius: 20px;
+  
+}
+.search>div>img{
+  margin-right: 5px;
+  width: 30px;
+  height: 30px;
+}
+input{
+  border: none;
+  background-color: rgba(255, 255, 255, 0);
+  padding: 10px;
+  width: 250px;
+  color: rgba(255, 255, 255, 0.521);
+}
+
+/* Remove the bottom border on focus */
+input:focus {
+  border-bottom: none;
+  border: none; /* Remove all borders */
+  outline: none; /* Remove default focus outline */
+  background-color: rgba(255, 255, 255, 0);
+}
+
+
+.body>ul>li:hover{
+  text-decoration: underline;
+}
+
+.search>p:hover{
+  text-decoration: none;
+}
+
+
+.hide{
+  transform: translateX(-1700px);
+  transition: transform 0.3s ease-in-out;
+    
+}
+.show{
+  transform: translateX(0px);
+  transition: transform 0.3s ease-in-out;
+    
+}
+
+.body{
+  display: none;
+}
+
+
+@media screen and (max-width: 768px) {
+  .body{
+    display: block;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+
+  .body>ul>li:nth-child(8):hover{
+    text-decoration: none;
+    transform: scale(1.2);
+    transition: transform 1s ease-in-out;
+  }
+}

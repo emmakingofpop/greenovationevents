@@ -1,0 +1,50 @@
+<div class="body">
+    <div class="video-container">
+        <div id="header" class="header" [style.backgroundColor]="bgColor">
+            <a href="/" style="text-decoration: none;">
+                <div class="logo">
+                    <p>Greenovation</p>
+                    <p>Events</p>
+                </div>
+            </a>
+            
+            <ul>
+                <li class="search">
+                    <div>
+                        <input #searchInput type="text" placeholder="Search" (keydown.enter)="searchAndScroll(searchInput.value)"/>
+                        <img (click)="searchAndScroll(searchInput.value)" src="search.png" alt="search"/>
+                    </div>
+                </li>
+                <li (click)="scrollToSection('AboutUs')">About Us</li>
+                <li (click)="scrollToSection('Services')">Services</li>
+                <li (click)="scrollToSection('Inspiration')">Inspiration</li>
+                <li (click)="scrollToSection('Partnerships')">Partnerships</li>
+                <li (click)="scrollToSection('Impact')">Impact</li>
+                <li (click)="scrollToSection('Solutions')">Solutions</li>
+                <li (click)="scrollToSection('Connect')">Connect</li>
+            </ul>
+            <div class="menu">
+                <img src="menu.png" class="menu1" alt="menu" (click)="toggle(!menu)" *ngIf="menu"/>
+                <img src="close.png" alt="close" (click)="toggle(!menu)" *ngIf="!menu"/>
+            </div>
+        </div>
+        <video #videoPlayer autoplay loop muted playsinline>
+            <source src="vv.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+       
+    </div>
+
+    <app-side-bar class="sidebar" [menu]="menu" (messageEvent)="toggle($event)"/>
+    
+    <div id="welcom" class="welcom" #scrollContainer>
+
+        <div class="loading">
+            <p>Greenovation</p>
+            <p>Events</p>
+        </div>
+
+        
+    </div>
+
+</div>

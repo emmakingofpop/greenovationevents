@@ -1,0 +1,18 @@
+<div class="body"  [class.hide]="menu" [class.show]="!menu" >
+    <ul>
+        <li (click)="toggle(!menu,'AboutUs')">About Us</li>
+        <li (click)="toggle(!menu,'Services')">Services</li>
+        <li (click)="toggle(!menu,'Inspiration')">Inspiration</li>
+        <li (click)="toggle(!menu,'Partnerships')">Partnerships</li>
+        <li (click)="toggle(!menu,'Impact')">Impact</li>
+        <li (click)="toggle(!menu,'Solutions')">Solutions</li>
+        <li (click)="toggle(!menu,'Connect')">Connect</li>
+        <li class="search">
+            <div>
+                <input #searchInput type="text" placeholder="Search" (keydown.enter)="searchAndScroll(searchInput.value)"/>
+                <img (click)="searchAndScroll(searchInput.value)" src="search.png" alt="search"/>
+            </div>
+        </li>
+        
+    </ul>
+</div>

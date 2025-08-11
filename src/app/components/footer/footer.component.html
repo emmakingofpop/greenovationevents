@@ -1,0 +1,59 @@
+<div class="body">
+    <div class="contain">
+        <div class="first-contact-item">
+            <div class="contact-item">
+              <img src="email-icon.gif" alt="Email Icon">
+              <a href="mailto:info@greenovationevents.com">info&#64;greenovationevents.com</a>
+            </div>
+            <div class="contact-item">
+              <img src="phone-icon.gif" alt="Phone Icon">
+              <a href="tel:+27782324084">+27 78 232 4084</a>
+              
+            </div>
+            
+        </div>
+        <div>
+            <div class="contact-item">
+              <img src="instagram-icon.gif" alt="Instagram Icon">
+              <a href="https://www.instagram.com/greenovationevents" target="_blank">Instagram</a>
+            </div>
+            <div class="contact-item">
+              <img src="facebook-icon.gif" alt="Facebook Icon">
+              <a href="https://www.facebook.com/profile.php?id=61560864547749" target="_blank">Facebook</a>
+            </div>
+        </div>
+        <div>
+            <div class="contact-item">
+              <img src="twitter-icon.gif" alt="Twitter Icon">
+              <a href="https://x.com/GreenOvation011" target="_blank">Twitter</a>
+            </div>
+            <div class="contact-item">
+              <img src="linkedin-icon.gif" alt="LinkedIn Icon">
+              <a href="https://www.linkedin.com/company/greenovation-events/" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+        <div>
+            <div class="contact-item">
+              <img src="whatsapp-icon.gif" alt="WhatsApp Icon">
+              <a href="https://wa.me/27782324084" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+        <div class="link">
+            <p (click)="toggle(0)">Greenovation Events Values</p>
+            <p (click)="toggle(1)">Ethics and Compliance</p>
+            <p (click)="toggle(2)">Privacy Policy</p>
+            <p (click)="toggle(3)">Terms of Use</p>
+            <p (click)="toggle(4)">Legal</p>
+        </div>
+        <img class="logo" src="logo.png" alt="logo"/>
+    </div>
+    <p style="text-align: center;margin-top: 20px;">© Greenovation Events Pty Ltd. 2025. All rights reserved.</p>
+</div>
+
+<div class="modal" [class.hide]="numberNav == 100" [class.show]="numberNav !=100">
+    <div *ngIf="numberNav !=100">
+        <h2 [class.hidetext]="numberNav == 100" [class.showtext]="numberNav !=100">{{sections[numberNav].title}}</h2>
+        <p *ngFor="let section of sections[numberNav].content">{{section}}</p>
+        <p (click)="toggle(100)" class="btn">close</p>
+    </div>
+</div>

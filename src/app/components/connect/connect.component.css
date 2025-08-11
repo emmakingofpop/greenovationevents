@@ -1,0 +1,363 @@
+.containue {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+  }
+  
+  .box {
+   
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+  }
+
+  .fade-in-right{
+    width: 50vw;
+    height: 500px;
+    overflow-y: auto;
+  }
+  
+  .content {
+    display: flex;
+    padding: 20px;
+    gap: 20px; /* Adds space between text and form */
+  }
+
+  @media screen and (max-width: 768px) {
+    
+    .box{
+      margin-top: 10dvw;
+    }
+
+    .fade-in-right{
+        width: 90vw;
+        height: 500px;
+        overflow-y: auto;
+      }
+      
+      .content {
+        display: grid;
+        padding: 20px;
+        gap: 20px; /* Adds space between text and form */
+      }
+     
+  }
+  
+  .text {
+    flex: 1;
+    max-width: 50%; /* Adjust the width to match other pages */
+    
+  }
+  
+  
+  
+  h2.fade-in-down {
+    margin-bottom: 10px; /* Adjust the bottom margin to reduce space */
+  }
+  
+  .text {
+    margin-top: 10px; /* Adjust the top margin to reduce space */
+  }
+  .text>p{
+    background-color: rgba(0, 0, 0, 0.747);
+  }
+  
+  .transparent-card p {
+    margin-top: 0; /* Ensures there’s no extra space inside the paragraph */
+  }
+  
+  
+  
+  .form {
+    flex: 1;
+    max-width: 100%;
+  }
+
+  .s{
+    display: flex;
+    padding-top: 20px;
+  }
+  
+  .accordion {
+    width: 100%;
+  }
+  
+  .accordion-item {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+  }
+  
+  .accordion-header {
+    padding: 10px;
+    background-color: #f7f7f73e;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+  }
+  
+  .accordion-body {
+    padding: 10px;
+    display: block; /* ligne modifier */
+  }
+  
+  .accordion-body.collapsed {
+    display: block;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+    width: 100%;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+    color: #0F3E35;
+  }
+  
+  .form-control {
+    background-color: rgba(255, 255, 255, 0);
+    width: 100%;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+  }
+
+  input,select,option {
+    border: none; /* Remove all borders */
+    border-bottom: 2px solid #000; /* Show only the bottom border */
+    outline: none; /* Remove default focus outline */
+    padding: 5px;
+    font-size: 16px;
+    width: 200px;
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+  }
+
+  input::placeholder {
+    color: gray; /* Black with 50% opacity */
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+  }
+
+  button{
+    background-color: rgba(255, 255, 255, 0);
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+    border-radius: 10px;
+    border: solid 1px white;
+    cursor: pointer;
+
+  }
+  a{
+    font-family: 'Montserrat', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+    text-decoration: none;
+    color: white;
+  }
+
+  button:hover{
+    transform: scale(1.2); /* Slightly bigger on hover */
+    transition: transform 0.3s ease-in-out;
+}
+
+a:hover{
+    transform: scale(1.2); /* Slightly bigger on hover */
+    transition: transform 0.3s ease-in-out;
+}
+
+  option{
+    background-color: rgba(255, 255, 255, 0.313);
+  }
+
+  /* Remove the bottom border on focus */
+    input:focus {
+        border-bottom: none;
+        border: none; /* Remove all borders */
+        outline: none; /* Remove default focus outline */
+        background-color: rgba(255, 255, 255, 0.258);
+        color: white;
+    }
+
+   textarea{
+    color: white;
+   } 
+   select{
+    color: white;
+   }
+   option{
+    color: #0F3E35;
+   }
+   .s>label{
+    color: white;
+   }
+  
+  .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s;
+  }
+  
+  .btn:disabled {
+    background-color: #cccccc3b;
+    cursor: not-allowed;
+  }
+  
+  .contact-section {
+    margin-top: 20px;
+  }
+  
+  .contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .contact-item img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+  }
+  
+
+  
+  .contact-item a:hover {
+    text-decoration: underline;
+  }
+  
+  .accordion-body input.ng-dirty.ng-invalid, 
+  .accordion-body select.ng-dirty.ng-invalid, 
+  .accordion-body textarea.ng-dirty.ng-invalid {
+    border-color: red;
+  }
+  
+  .accordion-body input.ng-dirty.ng-valid, 
+  .accordion-body select.ng-dirty.ng-valid, 
+  .accordion-body textarea.ng-dirty.ng-valid {
+    border-color: green;
+  }
+
+  .phone{
+    display: none;
+  }
+  .desktop{
+    display: block;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .content {
+      flex-direction: column;
+    }
+    .phone{
+      display: block;
+    }
+    .desktop{
+      display: none;
+    }
+    .text,
+    .form {
+      margin-right: 0;
+      max-width: 100%;
+    }
+  
+    .accordion-header {
+      padding: 8px;
+    }
+  
+    .accordion-body {
+      padding: 8px;
+    }
+  
+    .form-control {
+      font-size: 1rem;
+    }
+  
+    .btn {
+      padding: 8px 16px;
+      font-size: 1rem;
+    }
+  
+    .contact-item img {
+      width: 16px;
+      height: 16px;
+    }
+  
+    .contact-item a {
+      font-size: 1rem;
+    }
+  }
+  
+  .sx{
+    width: 20px;
+    height: 20px;
+    border-radius: 100px;
+  }
+
+  
+.icon{
+  opacity: 0.4;
+  transform: translateY(50px);
+  transition: transform 0.5s ease-in-out;
+}
+
+.rrr{
+  transform: translateY(0);
+  transition: transform 0.5s ease-in-out;
+  opacity: 1;
+}
+
+.textlarge{
+  transform: scale(0);
+}
+.mytextanimate{
+  
+  font-size: 40px;
+  animation: t 2s linear forwards;
+}
+
+@keyframes t {
+  from{
+    opacity: 0;
+    transform: scale(0.1);
+  }
+  to{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.connect{
+  margin-left: 20px;
+}

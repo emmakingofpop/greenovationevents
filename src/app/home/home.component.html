@@ -1,0 +1,47 @@
+<div >
+    <app-header ></app-header>
+</div>
+
+<div class="body">
+    <div class="view">
+        <div *ngIf="clicknav == 'true'">
+            <div class="loading">
+                <p #animatedText>
+                    <span>G</span>
+                    <span>r</span>
+                    <span>e</span>
+                    <span>e</span>
+                    <span>n</span>
+                    <span>o</span>
+                    <span>v</span>
+                    <span>a</span>
+                    <span>t</span>
+                    <span>i</span>
+                    <span>o</span>
+                    <span>n</span>
+                </p>
+                <p><span>E</span><span>v</span><span>e</span><span>n</span><span>t</span><span>s</span></p>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <section id="SericesScroll">
+            <app-services></app-services>
+        </section>
+        <section id="Inspiration">
+            <app-inspiration />
+        </section>
+        <section  id="Partnerships">
+            <app-partnerships></app-partnerships>
+        </section>
+        <section id="Impact">
+            <app-impact></app-impact>
+        </section>
+        <section id="Solutions" >
+            <app-solutions></app-solutions>
+        </section>
+        <section class="connect" id="Connect">
+            <app-connect></app-connect>
+        </section>
+    </div>
+</div>

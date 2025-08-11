@@ -1,0 +1,232 @@
+.container {
+ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+  }
+  
+  .box {
+    
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: lighter;
+    font-style: normal;
+    
+  }
+  
+  .box>h2{
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .contain{
+   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+
+  .card{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    box-shadow: 6px 6px 6px 6px rgba(0, 0, 0, 0.237);
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.9;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    
+  }
+
+  .card>div{
+    font-size: 13px;
+  }
+  .card>div>p{
+    width: 190px;
+  }
+
+  .thelast{
+    margin-top: -60px;
+  }
+
+ .middlecards{
+  width: 80vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -100px;
+ }
+
+  .info{
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+  }
+  .info>p{
+    width: 80vw;
+    height: 40vh;
+    font-size: 35px;
+    transition: opacity 1s ease-in-out;
+    
+  }
+
+  .paragraphTrue{
+    opacity: 1;
+    position: relative;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.747);
+  }
+  .paragraphFalse{
+    opacity: 0;
+    position: absolute;
+  }
+  
+.button{
+  width: 80vw;
+  text-align: start;
+  cursor: pointer;
+  margin-top: 20px;
+  
+}
+.button>div{
+  width: 100px;
+  margin-top: 20px;
+  border: solid 0.5px gray;
+  padding: 10px;
+  border-radius: 5px;
+  
+}
+
+.button>div:hover{
+  transform: scale(1.2); /* Slightly bigger on hover */
+  transition: transform 0.3s ease-in-out;
+  background-color: #0F3E35;
+}
+
+  .card>div{
+    width: 200px;
+    height: 200px;
+    padding: 20px 5px;
+    background-color: rgba(0, 0, 0, 0.438);
+    color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 100%;
+    text-align: center;
+  }
+
+  .card:hover{
+    transform: scale(1.2); /* Slightly bigger on hover */
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+  }
+  
+  @media screen and (max-width: 768px) {
+    
+    .card{
+      width: 300px;
+      height: 300px;
+    }
+    .card>div{
+      width: 300px;
+      height: 300px;
+      padding: 0px;
+      font-size: 25px;
+    }
+    
+    
+
+    .middlecards{
+      width: 80vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0px;
+      gap: 20px;
+      margin: 20px 0px;
+     }
+     .thelast{
+      margin-top: 0px;
+    }
+
+    .info{
+      position: relative;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      
+      gap: 20px; /* Adds space between text and form */
+    }
+
+    .info>p{
+      width: auto;
+      height: auto;
+      font-size: 16px;
+      background-color: rgba(0, 0, 0, 0.747);
+    }
+    .button{
+      position: relative;
+      width: 100%;
+      text-align: start;
+      cursor: pointer;
+      margin-top: 20px;
+      
+    }
+    .button>div{
+      position: absolute;
+      left: 0;
+    }
+  }
+
+  .scale{
+    animation: scale 1s ease-in-out;
+  }
+  
+  @keyframes scale {
+    from{
+        opacity: 0;
+        transform: scale(5); 
+        transition: transform 0.3s ease-in-out;
+    }
+    to{
+        opacity: 1;
+        transform: scale(100%); 
+        transition: transform 0.3s ease-in-out;
+    }
+}
+
+
+.textContent{
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity 2s ease-in-out;
+}
+
+.r{
+  transform: scale(1);
+  transition: transform 2s ease-in-out;
+  opacity: 1;
+}

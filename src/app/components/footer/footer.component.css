@@ -1,0 +1,143 @@
+.body{
+    width: 100vw;
+    background: rgba(0, 0, 0, 0.598);
+    padding-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.contain{
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+a,p{
+    color: #e9e9e9;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight:lighter;
+    font-size: 11px;
+    
+}
+
+.link{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+    padding-top: 30px;
+}
+.link>p:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+.contact-section {
+    margin-top: 20px;
+
+  }
+  
+  .contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .contact-item img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    background-color: white;
+    border-radius: 5px;
+  }
+  
+  .logo{
+    width: 70px;
+    height: auto;
+  }
+ 
+  
+  .contact-item a:hover {
+    text-decoration: underline;
+  }
+  
+  .modal{
+    position: fixed;
+    z-index: 2000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80dvw; /* Adjust as needed */
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .modal{
+    background-image: url('/bg.png');
+    background-size: cover; /* Ensure the image covers the entire viewport */
+    background-position: center; /* Center the image */
+    background-attachment: fixed; /* Keep it fixed while scrolling */
+    background-repeat: no-repeat; /* Prevent repetition */
+  }
+
+  .modal>div>h2{
+    text-transform: uppercase;
+    color: white;
+    animation: transform 4s ease-in-out;
+  }
+  .modal>div>p{
+    text-transform: lowercase;
+    margin-top: 10px;
+    font-size: small;
+  }
+
+  .btn{
+    border: solid 1px white;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px;
+  }
+
+  
+.hide{
+    transform: translateY(-1000px);
+    transition: transform 0.3s ease-in-out;
+      
+  }
+  .show{
+    transform: translate(-50%, -50%);
+    transition: transform 0.3s ease-in-out;
+      
+  }
+  .hidetext{
+    opacity: 0;
+    transform: translateY(-100px);
+    transition: transform 4s ease-in-out;
+      
+  }
+  .showtext{
+    opacity: 1;
+    transform: translateY(0);
+    transition: transform 4s ease-in-out;
+      
+  }
+
+  @media screen and (max-width: 768px) {
+    .contain{
+        display: grid;
+        grid-template-columns: 200px;
+    }
+    .modal>div{
+        height: 300px;
+        overflow-y: auto;
+    }
+    
+  }

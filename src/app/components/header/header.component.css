@@ -1,0 +1,249 @@
+
+.header{
+    position: fixed;
+    top: 0;
+    z-index: 5000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100dvw;
+    padding: 10px 0px;
+    background-color: rgba(0, 0, 0, 0.726);
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.297) ;
+    animation: scale 1s ease-in-out;
+}
+.header>ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    width: 80%;
+}
+.logo{
+    margin-left: 20px;
+}
+.logo,.loading{
+    display: flex;
+}
+
+.search>div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.21);
+    border-radius: 20px;
+    
+}
+.search>div>img{
+    margin-right: 5px;
+    width: 20px;
+    height: 20px;
+}
+input{
+    border: none;
+    background-color: rgba(255, 255, 255, 0);
+    padding: 10px;
+    width: 250px;
+    color: rgba(255, 255, 255, 0.975);
+}
+
+  /* Remove the bottom border on focus */
+  input:focus {
+    border-bottom: none;
+    border: none; /* Remove all borders */
+    outline: none; /* Remove default focus outline */
+    background-color: rgba(255, 255, 255, 0);
+}
+
+ul>li:nth-child(2),ul>li:nth-child(3),ul>li:nth-child(4),ul>li:nth-child(5),ul>li:nth-child(6),ul>li:nth-child(7),ul>li:nth-child(8){
+    margin-top: 10px;
+}
+
+.logo>p:nth-child(1),.loading>p:nth-child(1){
+    font-weight: 90;
+    color: rgba(255, 255, 255, 0.813);
+}
+.logo>p:nth-child(2),.loading>p:nth-child(2){
+    color: gray;
+}
+.logo>p,.loading>p{
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bolder;
+    font-style: normal;
+    font-size: larger;
+    color: rgba(0, 0, 0, 0.482);
+    cursor: pointer;
+}
+
+.loading>p{
+    font-size: 7vw;
+}
+
+.header>ul>li{
+    color: rgba(255, 255, 255, 0.826);
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 10px;
+    font-style: normal;
+    cursor: pointer;
+}
+
+.header>ul>li:hover{
+    transform: scale(1.2); /* Slightly bigger on hover */
+    transition: transform 0.3s ease-in-out;
+}
+
+.video-container {
+    overflow-x: hidden;
+}
+
+.video-container video {
+    width: 100dvw;
+    height: 100dvh;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    animation: scale 1s ease-in-out;
+    
+}
+
+
+.welcom{
+    width: 100dvw; /* 1 times the screen width */
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;  
+    top: 0;
+    z-index: 1000;
+    animation: scale 1s ease-in-out;
+}
+
+
+
+.ad div :nth-child(1){
+    font-size: 50px;
+    text-decoration: underline;
+}
+
+.ad div :nth-child(2){
+    font-size: 30px;
+}
+
+.ad ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ad ul>li{
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    border: solid 1px gray;
+    margin-left: 5px;
+    cursor: pointer;
+    
+}
+
+.d{
+    background-color: rgba(0, 0, 0, 0.626);
+}
+
+
+
+ 
+@keyframes slide {
+    from {
+     
+      transform: translateY(100%);
+    }
+    to {
+    
+      transform: translateY(0%);
+    }
+  }
+
+  
+
+  .menu{
+    display: none;
+    
+  }
+
+  .menu :nth-child(1){
+    border-radius: 5px;
+    padding: 5px;
+    background-color: rgba(255, 255, 255, 0.365);
+  }
+
+  .sidebar{
+    position: fixed;
+    right: 0;
+    z-index: 2000;
+  }
+
+  .hide{
+    transform: translateY(-700px);
+    transition: transform 0.3s ease-in-out;
+      
+  }
+  .show{
+    transform: translateY(0px);
+    transition: transform 0.3s ease-in-out;
+      
+  }
+
+  @media screen and (max-width: 768px) {
+    .header>ul{
+        display: none;
+    }
+
+        
+    .menu{
+        display: block;    
+    }
+    .menu>img{
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        margin-right: 15px;
+    }
+
+  }
+
+  
+/* Scrollbar width */
+::-webkit-scrollbar {
+    width: 0px;
+    }
+    
+    /* Scrollbar track */
+    ::-webkit-scrollbar-track {
+    background: rgba(255, 255, 0, 0);
+    }
+    
+    /* Scrollbar handle (thumb) */
+    ::-webkit-scrollbar-thumb {
+    background: rgba(255, 0, 0, 0);
+    border-radius: 1px;
+    }
+
+    @keyframes scale {
+        from{
+            opacity: 0;
+            transform: scale(5); 
+            transition: transform 0.3s ease-in-out;
+        }
+        to{
+            opacity: 1;
+            transform: scale(100%); 
+            transition: transform 0.3s ease-in-out;
+        }
+    }
